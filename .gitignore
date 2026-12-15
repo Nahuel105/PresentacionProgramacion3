@@ -1,0 +1,17 @@
+# --- .NET ---
+bin/
+obj/
+.vs/
+.atl/
+*.user
+*.suo
+
+# --- Angular / Node ---
+node_modules/
+dist/
+.angular/
+.env
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+@echo off
+echo Iniciando Backend (.NET)...
+start cmd /k "cd APISistemaVenta\SistemaVenta.API && dotnet run"
+
+echo Iniciando Frontend (Angular)...
+start cmd /k "cd AppPresentacionLibre && npm install && npm start"
